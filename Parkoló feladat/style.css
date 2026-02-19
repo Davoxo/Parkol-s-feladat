@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow-x: hidden;
+
+    
+    background-image: 
+        linear-gradient(rgba(0, 70, 140, 0.75), rgba(0, 120, 200, 0.75)),
+        url("parkolo.jpg");  
+        
+    background-size: cover;       
+    background-position: center;   
+    background-repeat: no-repeat;
+}
+
+
+.background-overlay {
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(3px);
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    z-index: 2;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #004a99;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    font-weight: 600;
+    color: #004a99;
+}
+
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.time-input {
+    display: flex;
+    gap: 10px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0066cc, #0099ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+.ticket {
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    font-family: monospace;
+    font-size: large;
+    white-space: pre-line;
+    color: #003366;
+}
+
+
+#result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ticket {
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+.ticket h2 {
+    color: #004a99;
+    margin-bottom: 15px;
+}
+
+.ticket-line {
+    height: 2px;
+    background: linear-gradient(to right, #0066cc, #00aaff);
+    margin: 15px 0;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0077cc;
+    margin-top: 10px;
+}
+
+.error-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    color: red;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+:root {
+    --logo-primary: invisible;
+    --logo-secondary: invisible;
+    --logo-text-dark: invisible;
+    --logo-bg: invisible;
+    
+    
+}
+
+.logo {
+    position: fixed;
+    top: 25px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 10;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logo-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, var(--logo-primary), var(--logo-secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--logo-bg);
+    
+    font-size: 50px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.logo-text {
+    
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    -webkit-text-stroke: 1px;
+    -webkit-text-stroke-color: gold;
+    -webkit-text-fill-color:gold ;
+}
+
+.logo-main {
+    font-weight: bold;
+    font-size: 35px;
+    color: var(--logo-text-dark);
+    
+}
+
+.logo-sub {
+    font-size: 20px;
+    color: var(--logo-primary);
+    -webkit-text-stroke-color: white;
+}

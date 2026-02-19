@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Parkolóház Díjkalkulátor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="logo">
+    <div class="logo-icon">👑</div>
+    <div class="logo-text">
+        <span class="logo-main">ParKING</span>
+        <span class="logo-sub">A legjobb díjkalkulátor</span>
+    </div>
+</div>
+
+
+    <div class="background-overlay"></div>
+
+    <div class="container">
+        <div class="card">
+
+            <h1>Parkolóház</h1>
+            <p class="subtitle">Online Díjkalkulátor</p>
+
+            <form id="parkingForm">
+
+                <div class="form-group">
+                    <label>Parkolási zóna</label>
+                    <select id="zone">
+                        <option value="A">A zóna (1000 Ft/óra)</option>
+                        <option value="B">B zóna (800 Ft/óra)</option>
+                        <option value="C">C zóna (600 Ft/óra)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Jármű típusa</label>
+                    <select id="vehicle">
+                        <option value="car">Személyautó</option>
+                        <option value="truck">Teherautó</option>
+                        <option value="van">Kisbusz</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Parkolási idő</label>
+                    <div class="time-input">
+                        <input type="number" id="hours" min="0" placeholder="Óra" required>
+                        <input type="number" id="minutes" min="0" max="59" placeholder="Perc" required>
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="pass">
+                    <label for="pass">Bérletes (20% kedvezmény)</label>
+                </div>
+
+                <button type="submit">Díj kiszámítása</button>
+
+            </form>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
